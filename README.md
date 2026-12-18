@@ -25,11 +25,13 @@ The purpose of this project is to demonstrate manual QA skills through explorato
 
 ## Reported Issues
 
-| ID | Title | Status |
-|---|---|---|
-| BUG-01 | Folder Navigation Displays a Non-Existent Folder After Renaming | New |
+| ID | Title | Status | Link |
+|---|---|---|---|
+| 01 | Folder Navigation Displays a Non-Existent Folder After Renaming | New | [01 report](Bug-Reports/01-Folder-Rename-Navigation.md) |
+| 02 | Duplicate Share Targets Are Displayed in the Share Menu | New | [02 report](Bug-Reports/02-Duplicate-Share-Targets.md) |
+| 03 | Selecting Messages Does Not Initiate File Sharing | New | [03 report](Bug-Reports/03-Messages-Share-Failure.md) |
+| 04 | Google Wallet Is Displayed as a Sharing Target for an Unsupported TXT File | New | [04 report](Bug-Reports/04-Google-Wallet-Unsupported-TXT.md) |
 
-See the [BUG-01 report](Bug-Reports/BUG-01-Folder-Rename-Navigation.md).
 
 ## Testing Approach
 

@@ -1,12 +1,12 @@
-# BUG-01: Folder Navigation Displays a Non-Existent Folder After Renaming
+# BUG 01: Folder Navigation Displays a Non-Existent Folder After Renaming
 
-**Application:** Amaze File Manager  
-**Platform:** Android  
-**Device:** Samsung Galaxy A53  
-**OS:** Android 16  
-**Test Type:** Functional Testing  
-**Severity:** Minor   
-**Priority:** Medium   
+**Application:** Amaze File Manager
+**Platform:** Android
+**Device:** Samsung Galaxy A53
+**OS:** Android 16
+**Test Type:** Functional Testing 
+**Severity:** Minor
+**Priority:** Medium
 **Status:** New
 
 ## Summary
@@ -40,8 +40,11 @@ Navigation should remain consistent with the current folder structure, and the r
 
 ## Attachments
 
-- Screen recording: `Evidence/Videos/BUG-01-folder-rename-navigation.mkv`
-- Screenshot: See the `Evidence/Screenshots/BUG-01-folder-rename-navigation.png`
+- Screen recording: 
+`Evidence/Videos/01-Folder-Rename-Navigation.mkv`
+- Screenshots: 
+`Evidence/Screenshots/01-01-Folder-Before-Rename.png`,
+`Evidence/Screenshots/01-02-Old-Folder-After-Swipe.png`
 
 ## Notes
 
