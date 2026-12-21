@@ -38,10 +38,17 @@ Applications that cannot process the selected file type should not be presented 
 
 ## Evidence
 
-- Screen recording: 
-`/Evidence/Videos/02-03-04-Messages-Share-Failure.mkv`
-- Screenshot: 
-`/Evidence/Screenshots/04-01-Google-Wallet-Unsupported-TXT.png`
+### Screen recording
+
+<video controls preload="metadata" src="../Evidence/Videos/02-03-04-Messages-Share-Failure.mp4">
+  Your browser does not support embedded MP4 video.
+</video>
+
+[Open screen recording](../Evidence/Videos/02-03-04-Messages-Share-Failure.mp4)
+
+### Screenshot
+
+![Google Wallet unsupported TXT format](../Evidence/Screenshots/04-01-Google-Wallet-Unsupported-TXT.png)
 
 ## Notes
 

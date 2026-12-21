@@ -40,11 +40,23 @@ Navigation should remain consistent with the current folder structure, and the r
 
 ## Attachments
 
-- Screen recording: 
-`Evidence/Videos/01-Folder-Rename-Navigation.mkv`
-- Screenshots: 
-`Evidence/Screenshots/01-01-Folder-Before-Rename.png`,
-`Evidence/Screenshots/01-02-Old-Folder-After-Swipe.png`
+### Screen recording
+
+<video controls preload="metadata" src="../Evidence/Videos/01-Folder-Rename-Navigation.mp4">
+  Your browser does not support embedded MP4 video.
+</video>
+
+[Open screen recording](../Evidence/Videos/01-Folder-Rename-Navigation.mp4)
+
+- Screenshots:
+
+### Folder before rename
+
+![Folder before rename](../Evidence/Screenshots/01-01-Folder-Before-Rename.png)
+
+### Old folder name after swipe
+
+![Old folder name after swipe](../Evidence/Screenshots/01-02-Old-Folder-After-Swipe.png)
 
 ## Notes
 

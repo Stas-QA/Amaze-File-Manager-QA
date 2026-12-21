@@ -42,10 +42,17 @@ Each available sharing target should be displayed only once, without duplicate e
 
 ## Evidence
 
-- Screen recording: 
-`/Evidence/Videos/02-03-04-Messages-Share-Failure.mkv`
-- Screenshot: 
-`/Evidence/Screenshots/02-01-Duplicate-Share-Targets.png`
+### Screen recording
+
+<video controls preload="metadata" src="../Evidence/Videos/02-03-04-Messages-Share-Failure.mp4">
+  Your browser does not support embedded MP4 video.
+</video>
+
+[Open screen recording](../Evidence/Videos/02-03-04-Messages-Share-Failure.mp4)
+
+### Screenshot
+
+![Duplicate share targets](../Evidence/Screenshots/02-01-Duplicate-Share-Targets.png)
 
 ## Notes
 
